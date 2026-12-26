@@ -16,5 +16,5 @@
  - Markdown
  
 ##Branching Strategy
- - main:stable code
- - features branches:individual features
+ - main : stable code
+ - features branches : individual features
