@@ -2,6 +2,7 @@
   Mini project for Agile practical
 
 ##Project Discription
+
   This Project is developed as part of Agile practical assignment to understand team collaboration and version control.
   
 ##Team Member
